@@ -14,4 +14,4 @@ When you are ready to start mattata, run the `launch.sh` script. This script wil
 
 To stop the bot, send "/shutdown" through Telegram. You can exit with Ctrl-C (or two Ctrl-C if using `launch.sh`), but this is not recommended as you risk losing data.
 
-Please note that certain plugins, such as `messaging.lua`, will require privacy mode to be disabled, if you want it to be useable in any group it isn't an administrator. Additionally, some plugins may require or make use of various API keys and/or other configuration values not set by default. See [Configuration](#configuration) for details.
+Please note that certain plugins, such as `messaging.lua`, will require privacy mode to be disabled, if you want it to be useable in any group it isn't an administrator. Additionally, some plugins may require or make use of various API keys and/or other configuration values not set by default.
