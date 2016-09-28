@@ -1,4 +1,4 @@
-# Configuration
+# Configuring mattata
 
 mattata's configurable settings are stored in `configuration.lua`. Here you will find any variables necessary for mattata to work as expected, such as API keys, custom error messages, and enabled plugins.
 
