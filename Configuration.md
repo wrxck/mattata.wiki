@@ -28,7 +28,7 @@ These are the generic error messages used by most plugins. These belong in a tab
 #### Plugins table
 This table is an array of the names of enabled plugins. To enable a plugin, add its name to the list.
 
-## Control plugins
+### Control plugins
 Some plugins are designed to be used by the bot's owner. Here are some examples, how they're used, and what they do.
 
 | Plugin          | Command    | Function                                           |
