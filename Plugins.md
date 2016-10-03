@@ -8,10 +8,8 @@ As of v2.3, mattata has the following plugins (by default):
 * `nick.lua`
 * `bandersnatch.lua`
 * `wikipedia.lua`
-* `simplewikipedia.lua`
 * `remind.lua`
 * `ping.lua`
-* `pong.lua`
 * `calc.lua`
 * `urbandictionary.lua`
 * `dice.lua`
@@ -35,8 +33,6 @@ As of v2.3, mattata has the following plugins (by default):
 * `chuck.lua`
 * `id.lua`
 * `loremipsum.lua`
-* `baconipsum.lua`
-* `skateipsum.lua`
 * `starwars.lua`
 * `setandget.lua`
 * `lua.lua`
@@ -70,7 +66,6 @@ As of v2.3, mattata has the following plugins (by default):
 * `itunes_album_artwork.lua`
 * `github.lua`
 * `leavechat.lua`
-* `unban.lua`
 * `chatinfo.lua`
 * `identicon.lua`
 * `mcface.lua`
