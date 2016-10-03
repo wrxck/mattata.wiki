@@ -1,1 +1,1 @@
-**Current version:** 2.3
+**Current version:** 2.4
