@@ -78,6 +78,8 @@ As of v2.5, mattata has the following plugins (by default):
 * `help.lua`
 * `faces.lua`
 * `messaging.lua`
+* `istuesday.lua`
+* `spotify.lua`
 * `tobase64.lua`
 * `tohex.lua`
 * `hextorgb.lua`
