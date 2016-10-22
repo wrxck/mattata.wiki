@@ -2,7 +2,7 @@
 
 mattata is a plugin based bot for Telegram, meaning its functions are highly-configurable and new ones can be developed easily and implemented with minimal effort.
 
-As of v2.6, mattata has the following plugins (by default):
+As of v3.0, mattata has the following plugins (by default):
 * `control.lua`
 * `about.lua`
 * `nick.lua`
@@ -47,8 +47,6 @@ As of v2.6, mattata has the following plugins (by default):
 * `yeoldinsult.lua`
 * `ispwned.lua`
 * `yomama.lua`
-* `ispwned.lua`
-* `yomama.lua`
 * `guidgen.lua`
 * `pwgen.lua`
 * `canitrust.lua`
@@ -66,7 +64,6 @@ As of v2.6, mattata has the following plugins (by default):
 * `itunes_album_artwork.lua`
 * `github.lua`
 * `leavechat.lua`
-* `chatinfo.lua`
 * `identicon.lua`
 * `mcface.lua`
 * `qrgen.lua`
