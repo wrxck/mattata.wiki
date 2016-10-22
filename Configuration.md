@@ -8,10 +8,10 @@ This section includes an exhaustive list of possible configuration values for ma
 
 | Name             | Default | Description                                            |
 |:-----------------|:--------|:-------------------------------------------------------|
-| `bot_api_key`    | nil     | Telegram bot API token.                                |
-| `owner_id`       | nil     | Telegram ID of the bot owner.                          |
-| `admin_group`    | nil     | Telegram ID of the recipient group for error messages. |
-| `command_prefix` | `"/"`   | Character (or string) to be used for bot commands.     |
+| `botToken`    | nil     | Telegram bot API token.                                |
+| `owner`       | nil     | Telegram ID of the bot owner.                          |
+| `adminGroup`    | nil     | Telegram ID of the recipient group for error messages. |
+| `commandPrefix` | `"/"`   | Character (or string) to be used for bot commands.     |
 | `language`       | `"en"`  | Two-letter ISO 639-1 language code.                    |
 
 #### Error messages
