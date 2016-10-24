@@ -80,3 +80,8 @@ As of v3.0, mattata has the following plugins (by default):
 * `tobase64.lua`
 * `tohex.lua`
 * `hextorgb.lua`
+* `isp.lua`
+* `rss.lua`
+* `dns.lua`
+* `tts.lua`
+* `location.lua`
