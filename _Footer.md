@@ -1,1 +1,1 @@
-**Current version:** mattata v3
+**Current version:** mattata v3.2
