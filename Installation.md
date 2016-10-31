@@ -1,6 +1,6 @@
 # Installing mattata
 
-mattata uses Lua (5.3 is recommended, however it will work with 5.2) and the following Lua libraries: luasocket, luasec, multipart-post, dkjson and lua-serpent. These dependencies are included with mattata.
+mattata uses Lua (5.3 is recommended, however it will work with 5.2) and various Lua libraries. The required dependencies can be installed with the `install-dependencies.sh` script.
 
 To get started, fork and/or clone the repository, and insert the following values into `configuration.lua`:
 
