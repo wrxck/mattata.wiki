@@ -33,7 +33,5 @@ Some plugins are designed to be used by the bot's owner. Here are some examples,
 
 | Plugin          | Command    | Function                                           |
 |:----------------|:-----------|:---------------------------------------------------|
-| `control.lua`   | /reboot    | Reloads all plugins and configuration.             |
-|                 | /shutdown  | Shuts down the bot after saving the database.      |
-|                 | /script    | Runs a list a bot commands, separated by newlines. |
+| `control.lua`   | /reload    | Reloads all plugins and the configuration.         |
 | `lua.lua`       | /lua       | Executes Lua commands in the bot's environment.    |
