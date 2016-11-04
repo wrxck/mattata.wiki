@@ -2,19 +2,15 @@
 
 mattata is a plugin based bot for Telegram, meaning its functions are highly-configurable and new ones can be developed easily and implemented with minimal effort.
 
-As of v3, mattata has the following plugins (by default):
+As of v4, mattata has the following plugins (by default):
 * `control.lua`
-* `about.lua`
-* `nick.lua`
 * `bandersnatch.lua`
 * `wikipedia.lua`
-* `remind.lua`
 * `ping.lua`
 * `calc.lua`
 * `urbandictionary.lua`
 * `dice.lua`
 * `imdb.lua`
-* `me.lua`
 * `slap.lua`
 * `time.lua`
 * `translate.lua`
@@ -34,7 +30,6 @@ As of v3, mattata has the following plugins (by default):
 * `id.lua`
 * `loremipsum.lua`
 * `starwars.lua`
-* `setandget.lua`
 * `lua.lua`
 * `9gag.lua`
 * `lyrics.lua`
@@ -55,28 +50,21 @@ As of v3, mattata has the following plugins (by default):
 * `apod.lua`
 * `hackernews.lua`
 * `coinflip.lua`
-* `rms.lua`
-* `patterns.lua`
+* `doggo.lua`
 * `xkcd.lua`
 * `jsondump.lua`
 * `giphy.lua`
 * `itunes.lua`
-* `itunes_album_artwork.lua`
 * `github.lua`
-* `leavechat.lua`
 * `identicon.lua`
-* `mcface.lua`
 * `qrgen.lua`
 * `bible.lua`
-* `pokemon_go.lua`
 * `echo.lua`
 * `synonym.lua`
 * `lastfm.lua`
-* `help.lua`
-* `faces.lua`
-* `messaging.lua`
-* `istuesday.lua`
 * `spotify.lua`
+* `trump.lua`
+* `istuesday.lua`
 * `tobase64.lua`
 * `tohex.lua`
 * `hextorgb.lua`
@@ -85,3 +73,27 @@ As of v3, mattata has the following plugins (by default):
 * `dns.lua`
 * `tts.lua`
 * `location.lua`
+* `exec.lua`
+* `shorten.lua`
+* `weather.lua`
+* `youtube.lua`
+* `kick.lua`
+* `unban.lua`
+* `ban.lua`
+* `bing.lua`
+* `inline_messaging.lua`
+* `shout.lua`
+* `doge.lua`
+* `deadbaby.lua`
+* `yify.lua`
+* `flickr.lua`
+* `twitch.lua`
+* `plugins.lua`
+* `set.lua`
+* `get.lua`
+* `youtube-dl.lua`
+* `github-feed.lua`
+* `help.lua`
+* `faces.lua`
+* `sed.lua`
+* `messaging.lua`
